@@ -3,6 +3,6 @@ pull_request_rules:
     conditions:
       - base=main
     actions:
-      - label:
-          add:
-            - mergify-lab-probe
+      label:
+        add:
+          - mergify-lab-probe
