@@ -1,0 +1,1 @@
+Mergify authorized lab trigger for workflow automation rule testing.
